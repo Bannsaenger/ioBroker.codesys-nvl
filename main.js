@@ -19,6 +19,7 @@ const fs = require('node:fs');
 const udp = require('node:dgram');
 const xmlHandler = require('fast-xml-parser');
 const iec = require('iec-61131-3');
+const { registerUsedResource } = require('./lib/usedResources');
 
 /**
  * @typedef {object} gvlInfo
@@ -213,6 +214,7 @@ class CodesysNvl extends utils.Adapter {
         this.log.info(`Codesys-NVL server ready on <${addr.address}> port <${addr.port}> proto <${addr.family}>`);
         // Set the connection indicator after server goes for listening
         this.setState('info.connection', true, true);
+        registerUsedResource(this, 'udpPort', { port: addr.port, bind: addr.address }).catch(() => {});
     }
 
     /**
