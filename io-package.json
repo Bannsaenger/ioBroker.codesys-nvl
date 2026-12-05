@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "codesys-nvl",
-    "version": "0.0.6",
+    "version": "0.0.7",
     "news": {
+      "0.0.7": {
+        "en": "The used UDP port is reported to js-controller 8, which warns when a port is used twice. Before, js-controller 8 listed it as a TCP port\nupdated dependencies",
+        "de": "JS-Controller 8 meldet den UDP-Port, der warnt, wenn er zweimal benutzt wird. Vorher gab JS-Controller 8 ihn als TCP-Port\nNeue Abhängigkeiten",
+        "ru": "Об используемом порте UDP сообщается в js-controller 8, который предупреждает, если порт используется дважды. Ранее js-controller 8 указывал его как TCP-порт\nобновленные зависимости",
+        "pt": "A porta UDP usada é relatada ao js-controller 8, que avisa quando usada duas vezes. Antes, o js-controller 8 a listava como TCP\nnovas dependências",
+        "nl": "De gebruikte UDP-poort wordt gerapporteerd aan js-controller 8, die waarschuwt wanneer een poort twee keer wordt gebruikt. Vroeger vermeldde js-controller 8 het als een TCP-poort\nbijgewerkte afhankelijkheden",
+        "fr": "Le port UDP utilisé est signalé à js-controller 8, qui avertit en cas de double port. Avant, JS-Controller 8 l'indiquait comme port TCP\ndépendances mises à jour",
+        "it": "La porta UDP usata viene segnalata a js-controller 8, che avvisa due volte. Prima, js-controller 8 la indicava come porta TCP\ndipendenze aggiornate",
+        "es": "El puerto UDP utilizado se envía al js-controller 8, que avisa cuando un puerto se usa dos veces. Antes, js-controller 8 lo ponía como puerto TCP\ndependencias actualizadas",
+        "pl": "Używany port UDP jest zgłaszany do js-controller 8, który ostrzega, gdy port jest używany dwukrotnie. Wcześniej js-controller 8 wymienił go jako port TCP\nzaktualizowane zależności",
+        "uk": "Використовуваний порт UDP повідомляється js-контролеру 8, який попереджає, коли порт використовується двічі. Раніше js-контролер 8 перераховував його як порт TCP\nоновлені залежності",
+        "zh-cn": "使用的 UDP 端口会报告给 js-controller 8，当一个端口被使用两次时，它会发出警告。以前，js-controller 8 将其列为 TCP 端口\n更新的依赖关系"
+      },
       "0.0.6": {
         "en": "fixed last errors from code review",
         "de": "Die letzten Fehler aus der Codeüberprüfung wurden behoben.",
