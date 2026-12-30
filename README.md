@@ -118,7 +118,7 @@ In a **send** list you can set the values in the database to transmit the data t
 
 MIT License
 
-Copyright (c) 2024 - 2026 Bannsaenger <bannsaenger@gmx.de>
+Copyright (c) 2024-2027 Bannsaenger <bannsaenger@gmx.de>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
